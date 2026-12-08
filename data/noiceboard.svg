@@ -100,8 +100,8 @@
       <g transform="translate(0 93)">
         <text class="muted" x="0" y="0">Python</text>
         <rect x="118" y="-10" width="236" height="8" rx="4" fill="#1a3326"/>
-        <rect x="118" y="-10" width="30" height="8" rx="4" fill="#4f9dff"/>
-        <text class="tiny" x="366" y="0">13%</text>
+        <rect x="118" y="-10" width="26" height="8" rx="4" fill="#4f9dff"/>
+        <text class="tiny" x="366" y="0">11%</text>
       </g>
     </g>
   </g>
@@ -177,7 +177,7 @@
   </g>
 
   <g transform="translate(568 384)">
-    <text class="tiny" x="0" y="0">Generated Dec 7, 2026.</text>
+    <text class="tiny" x="0" y="0">Generated Dec 8, 2026.</text>
     <text class="tiny" x="326" y="0" text-anchor="end">Open the repo for the full board.</text>
   </g>
 
